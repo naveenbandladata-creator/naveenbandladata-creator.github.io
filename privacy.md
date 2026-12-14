@@ -1,16 +1,16 @@
 # Privacy Policy - Spark in Motion Uploader
 
-Last updated: October 31, 2026
+Last updated: December 14, 2026
 
 Spark in Motion Uploader is a private tool operated by Naveen Bandla, owner of the Data in Motion YouTube channel. It is used only by the channel owner to publish the channel's own content.
 
 ## What the app accesses
 
-With the channel owner's permission, the app uses YouTube API Services to upload videos, set thumbnails, add captions, and create or update playlists on the owner's own channel. It reads basic channel information, such as the channel name and ID, to confirm it is posting to the correct channel.
+With the channel owner's permission, the app uses YouTube API Services to upload videos, set thumbnails, add captions, create or update playlists, set video privacy and publish times, and post comments on the owner's own channel. It reads basic channel information, such as the channel name and ID, to confirm it is posting to the correct channel, and it reads the owner's own channel statistics through the YouTube Analytics API to plan future videos. It never reads or stores data about other channels or viewers.
 
 ## What the app stores
 
-The app stores an OAuth refresh token so it can upload new episodes on a schedule. The token is kept privately by the channel owner and is used for no other purpose. The app does not collect, store, sell or share personal data about viewers or any other users, and it does not use cookies or analytics.
+The app stores an OAuth refresh token so it can upload new episodes on a schedule. The token is kept privately by the channel owner and is used for no other purpose. The app does not collect, store, sell or share personal data about viewers or any other users, and this website does not use cookies or any tracking. Channel statistics read through the YouTube Analytics API are aggregate figures about the owner's own channel and are used only by the owner.
 
 ## Sharing
 
