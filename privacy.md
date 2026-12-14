@@ -6,7 +6,7 @@ Spark in Motion Uploader is a private tool operated by Naveen Bandla, owner of t
 
 ## What the app accesses
 
-With the channel owner's permission, the app uses YouTube API Services to upload videos, set thumbnails, add captions, create or update playlists, set video privacy and publish times, and post comments on the owner's own channel. It reads basic channel information, such as the channel name and ID, to confirm it is posting to the correct channel, and it reads the owner's own channel statistics through the YouTube Analytics API to plan future videos. It never reads or stores data about other channels or viewers.
+With the channel owner's permission, the app uses YouTube API Services to upload videos, set thumbnails, add captions, create or update playlists, set video privacy and publish times, and post comments on the owner's own channel. It reads basic channel information, such as the channel name and ID, to confirm it is posting to the correct channel, and it reads the owner's own channel statistics through the YouTube Analytics API to plan future videos. It never reads or stores data about other channels or viewers. Separately, it can use Google Drive, limited to files the app itself creates, to keep backup copies of the owner's own video files.
 
 ## What the app stores
 
